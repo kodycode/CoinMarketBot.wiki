@@ -9,6 +9,9 @@
 | $help | | Displays available commands and descriptions of them |
 
 ## SubscriberCommands:
+In place of the live command, we have a new subscriber feature. You can subscribe to the bot's subscriber list with ```$sub```, and from there you can add currencies to receive live posts from using ```$addc [enter cryptocurrency here]```. You can also toggle if you want the bot to purge messages or not (by default it will not purge the messages) by typing ```$purge```. To remove a currency you do not want to subscribe from, simply type ```$remc [cryptocurrency here]```. To unsub from the channel, just type ```$unsub```.
+
+
 | Commands      | Arguments | Output        |
 | ------------- | --------- | :------------:|
 | $sub | **1.** (Optional) Currency to convert to (i.e. USD, EUR, etc.) | Subscribes the current channel to live updates |
@@ -23,6 +26,6 @@ If no fiat currency is entered, the command will default to display in USD.
 
 USD, AUD, BRL, CAD, CHF, CLP, CNY, CZK, DKK, EUR, GBP, HKD, HUF, IDR, ILS, INR, JPY, KRW, MXN, MYR, NOK, NZD, PHP, PKR, PLN, RUB, SEK, SGD, THB, TRY, TWD, ZAR
 
-**Currently, conversions are handled by a 3rd party library to simplify the amount of requests needed. It may not be as exact as what coinmarketcap says on their website, but it should be accurate.**
+**Currently, fiat conversions are handled by a 3rd party library to simplify the amount of requests needed. It may not be as exact as what coinmarketcap says on their website, but it should be accurate.**
 
 Stay tuned for more features.
