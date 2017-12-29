@@ -11,6 +11,7 @@
 ## SubscriberCommands:
 In place of the live command, we have a new subscriber feature. You can subscribe to the bot's subscriber list with ```$sub```, and from there you can add currencies to receive live posts from using ```$addc [enter cryptocurrency here]```. You can also toggle if you want the bot to purge messages or not (by default it will not purge the messages) by typing ```$purge```. To remove a currency you do not want to subscribe from, simply type ```$remc [cryptocurrency here]```. To unsub from the channel, just type ```$unsub```.
 
+The bot will post an update every 5 minutes, since the coinmarketcap data is updated every 5 minutes.
 
 | Commands      | Arguments | Output        |
 | ------------- | --------- | :------------:|
