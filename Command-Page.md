@@ -11,6 +11,7 @@
 ## MiscCommands:
 | Commands      | Arguments | Output        |
 | ------------- | --------- | :------------:|
+| $profile | | Shows profile page |
 | $contact | | Shows contact information |
 | $donate | | Shows donation information |
 
