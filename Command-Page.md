@@ -25,7 +25,7 @@ The bot will post an update every 5 minutes, since the coinmarketcap data is upd
 | ------------- | --------- | :------------:|
 | $sub | **1.** (Optional) Fiat currency to convert to | Subscribes the current channel to live updates<br>(i.e. $sub eur) |
 | $unsub | | Unsubscribes the channel from live updates |
-| $purge | | Toggles whether you want the bot to purge messages in the server or not (removes 10 msgs every iteration) |
+| $purge | | Toggles whether you want the bot to purge messages in the server or not (removes 100 msgs every iteration) |
 | $addc | **1.** Cryptocurrency to get live updates of | Adds a cryptocurrency to get live updates of<br>(i.e. $addc bitcoin)<br>(i.e. $addc btc) |
 | $remc | **1.** Cryptocurrency to remove from getting live updates of| Removes a cryptocurrency from getting live updates of<br>(i.e. $remc bitcoin)<br>(i.e. $remc btc) |
 
