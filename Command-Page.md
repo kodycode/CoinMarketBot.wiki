@@ -42,8 +42,8 @@ You can set alerts with this bot using the following commands. Once you add an a
 ## MiscCommands:
 | Commands      | Arguments | Output        |
 | ------------- | --------- | :------------:|
-| $profile | | Shows profile page |
-| $contact | | Shows contact information |
+| $profile | | Shows the bot profile page |
+| $info | | Shows information about the bot |
 | $donate | | Shows donation information |
 
 Stay tuned for more features.
