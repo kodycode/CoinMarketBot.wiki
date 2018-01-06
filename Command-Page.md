@@ -9,11 +9,11 @@ USD, AUD, BRL, CAD, CHF, CLP, CNY, CZK, DKK, EUR, GBP, HKD, HUF, IDR, ILS, INR, 
 ## CoinMarketCommands:
 | Commands      | Arguments | Output        |
 | ------------- | --------- | :------------:|
-| $search or $s | **1.** Cryptocurrency to search for<br>For multiple searches, seperate each coin with a comma<br>**2.** (Optional) Fiat currency to convert to | Displays the data of the specified currency.<br>(i.e. `$search bitcoin eur`)<br>(i.e. `$s btc eur`) |
-| $profit or $p | **1.** Cryptocurrency to search for <br>**2.** Amount of crypto coins<br>**3.** Cost of each crypto coin that was bought at<br>**4.** (Optional) Fiat currency to convert to | Determines how much profit you've made based on the cryptocurrency you specify, the amount of coins that was bought, and the price of each coin<br>(i.e. `$profit bitcoin 500 3 eur`)<br>(i.e. `$p btc 500 3 eur`) |
-| $cb | **1.** Cryptocurrency to convert from<br>**2.** Cryptocurrency to convert to<br>**3.** Amount of currency to convert | Displays conversion results from one cryptocurrency to another<br>(i.e. `$cb bitcoin tether 500`)<br>(i.e. `$cb btc usdt 500`)  |
-| $cc | **1.** Cryptocurrency to search for<br>**2.** Amount of crypto coins<br>**3.** (Optional) Fiat currency to convert to | Displays conversion results from an x amount of coins to fiat currency<br>(i.e. `$cc bitcoin 500 cad`)<br>(i.e. `$cc btc 500 cad`) |
-| $cf | **1.** Cryptocurrency to search for<br>**2.** Amount of money to convert to coins<br>**3.** (Optional) Fiat currency to convert to | Displays conversion results from fiat currency to an x amount of coins<br>(i.e. `$cf bitcoin 15000 cad`)<br>(i.e. `$cf btc 15000 cad`) |
+| $search or $s | **1.** Cryptocurrency to search for<br>For multiple searches, seperate each coin with a comma<br><br>**2.** (Optional) Fiat currency to convert to | Displays the data of the specified currency.<br>(i.e. `$search bitcoin eur`)<br>(i.e. `$s btc eur`) |
+| $profit or $p | **1.** Cryptocurrency to search for <br><br>**2.** Amount of crypto coins<br><br>**3.** Cost of each crypto coin that was bought at<br><br>**4.** (Optional) Fiat currency to convert to | Determines how much profit you've made based on the cryptocurrency you specify, the amount of coins that was bought, and the price of each coin<br>(i.e. `$profit bitcoin 500 3 eur`)<br>(i.e. `$p btc 500 3 eur`) |
+| $cb | **1.** Cryptocurrency to convert from<br><br>**2.** Cryptocurrency to convert to<br><br>**3.** Amount of currency to convert | Displays conversion results from one cryptocurrency to another<br>(i.e. `$cb bitcoin tether 500`)<br>(i.e. `$cb btc usdt 500`)  |
+| $cc | **1.** Cryptocurrency to search for<br><br>**2.** Amount of crypto coins<br><br>**3.** (Optional) Fiat currency to convert to | Displays conversion results from an x amount of coins to fiat currency<br>(i.e. `$cc bitcoin 500 cad`)<br>(i.e. `$cc btc 500 cad`) |
+| $cf | **1.** Cryptocurrency to search for<br><br>**2.** Amount of money to convert to coins<br><br>**3.** (Optional) Fiat currency to convert to | Displays conversion results from fiat currency to an x amount of coins<br>(i.e. `$cf bitcoin 15000 cad`)<br>(i.e. `$cf btc 15000 cad`) |
 | $stats | **1.** (Optional) Fiat currency to convert to | Displays the overall stats of the coin market<br>(i.e. `$stats cad`) |
 | $help | | Displays available commands and descriptions of them<br>(i.e. `$help`) |
 
@@ -35,8 +35,8 @@ You can set alerts with this bot using the following commands. Once you add an a
 
 | Commands      | Arguments | Output        |
 | ------------- | --------- | :------------:|
-| $adda | 1. Cryptocurrency to set an alert of<br>2. Operator to compare the price specified and the market price. Choices are (`<`, `<=`, `>`, `>=`)<br>3. Price for condition to meet<br>4. (Optional) Fiat currency to convert to | Adds an alert notification for the user when a price meets the condition specified<br>(i.e. `$adda bitcoin <= 15000 aud`) |
-| $rema | 1. Number of the specific alert to remove | Removes an alert notification made from the user. Use $geta to see what alert number's you can remove first.<br>(i.e. `$rema 5`) |
+| $adda | **1.** Cryptocurrency to set an alert of<br><br>**2.** Operator to compare the price specified and the market price. Choices are (`<`, `<=`, `>`, `>=`)<br><br>**3.** Price for condition to meet<br><br>**4.** (Optional) Fiat currency to convert to | Adds an alert notification for the user when a price meets the condition specified<br>(i.e. `$adda bitcoin <= 15000 aud`) |
+| $rema | **1.** Number of the specific alert to remove | Removes an alert notification made from the user. Use $geta to see what alert number's you can remove first.<br>(i.e. `$rema 5`) |
 | $geta | | Gets the list of alerts made from the user |
 
 ## MiscCommands:
