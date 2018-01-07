@@ -15,7 +15,6 @@ USD, AUD, BRL, CAD, CHF, CLP, CNY, CZK, DKK, EUR, GBP, HKD, HUF, IDR, ILS, INR, 
 | $cc | **1.** Cryptocurrency to search for<br><br>**2.** Amount of crypto coins<br><br>**3.** (Optional) Fiat currency to convert to | Displays conversion results from an x amount of coins to fiat currency<br>(i.e. `$cc bitcoin 500 cad`)<br>(i.e. `$cc btc 500 cad`) |
 | $cf | **1.** Cryptocurrency to search for<br><br>**2.** Amount of money to convert to coins<br><br>**3.** (Optional) Fiat currency to convert to | Displays conversion results from fiat currency to an x amount of coins<br>(i.e. `$cf bitcoin 15000 cad`)<br>(i.e. `$cf btc 15000 cad`) |
 | $stats | **1.** (Optional) Fiat currency to convert to | Displays the overall stats of the coin market<br>(i.e. `$stats cad`) |
-| $help | | Displays available commands and descriptions of them<br>(i.e. `$help`) |
 
 ## SubscriberCommands:
 In place of the live command, we have a new subscriber feature. You can subscribe to the bot's subscriber list with ```$sub```, and from there you can add currencies to receive live posts from using ```$addc [enter cryptocurrency here]```. You can also toggle if you want the bot to purge messages or not (by default it will not purge the messages) by typing ```$purge```. To remove a currency you do not want to subscribe from, simply type ```$remc [cryptocurrency here]```. To unsub from the channel, just type ```$unsub```.
@@ -31,7 +30,7 @@ The bot will post an update every 5 minutes, since the coinmarketcap data is upd
 | $remc | **1.** Cryptocurrency to remove from getting live updates of| Removes a cryptocurrency from getting live updates of<br>(i.e. `$remc bitcoin`)<br>(i.e. `$remc btc`) |
 
 ## AlertCommands:
-You can set alerts with this bot using the following commands. Once you add an alert with the `$adda$` command, the bot will message the user directly once the condition has been met. For example, if you added an alert with `$adda bitcoin > 15000`, the user will get a message from the bot saying that the price of bitcoin is above 15000 USD if no fiat was specified.
+You can set alerts with this bot using the following commands. Once you add an alert with the `$adda` command, the bot will message the user directly once the condition has been met. For example, if you added an alert with `$adda bitcoin > 15000`, the user will get a message from the bot saying that the price of bitcoin is above 15000 USD if no fiat was specified.
 
 | Commands      | Arguments | Output        |
 | ------------- | --------- | :------------:|
@@ -45,5 +44,6 @@ You can set alerts with this bot using the following commands. Once you add an a
 | $profile | | Shows the bot profile page |
 | $info | | Shows information about the bot |
 | $donate | | Shows donation information |
+| $help | | Displays available commands and descriptions of them |
 
 Stay tuned for more features.
