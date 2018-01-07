@@ -17,7 +17,7 @@ USD, AUD, BRL, CAD, CHF, CLP, CNY, CZK, DKK, EUR, GBP, HKD, HUF, IDR, ILS, INR, 
 | $stats | **1.** (Optional) Fiat currency to convert to | Displays the overall stats of the coin market<br>(i.e. `$stats cad`) |
 
 ## SubscriberCommands:
-In place of the live command, we have a new subscriber feature. You can subscribe to the bot's subscriber list with ```$sub```, and from there you can add currencies to receive live posts from using ```$addc [enter cryptocurrency here]```. You can also toggle if you want the bot to purge messages or not (by default it will not purge the messages) by typing ```$purge```. Before it posts the live updates, the bot will remove past messages beforehand then post the new update with purge mode on. To remove a currency you do not want to subscribe from, simply type ```$remc [cryptocurrency here]```. To unsub from the channel, just type ```$unsub```.
+In place of the live command, we have a new subscriber feature. You can subscribe to the bot's subscriber list with ```$sub```, and from there you can add currencies to receive live posts from using ```$addc [enter cryptocurrency here]```. You can also toggle if you want the bot to purge messages or not (by default it will not purge the messages) by typing ```$purge```. With purge mode on, the bot will remove past messages beforehand then post the new update. To remove a currency you do not want to subscribe from, simply type ```$remc [cryptocurrency here]```. To unsub from the channel, just type ```$unsub```.
 
 The bot will post an update every 5 minutes, since the coinmarketcap data is updated every 5 minutes.
 
