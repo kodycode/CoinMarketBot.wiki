@@ -44,6 +44,11 @@ You can set alerts with this bot using the following commands. Once you add an a
 | $profile | | Shows the bot profile page |
 | $info | | Shows information about the bot |
 | $donate | | Shows donation information |
+
+## BotCommands
+| Commands      | Arguments | Output        |
+| ------------- | --------- | :------------:|
+| $prefix | **1.** Whatever you'd like to use instead of the '$' prefix | Changes the bot prefix for your server<br>(i.e. `$prefix !`) |
 | $help | | Displays available commands and descriptions of them |
 
 Stay tuned for more features.
