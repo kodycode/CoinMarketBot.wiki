@@ -50,5 +50,3 @@ You can set alerts with this bot using the following commands. Once you add an a
 | ------------- | --------- | :------------:|
 | $prefix | **1.** Whatever you'd like to use instead of the '$' prefix | Changes the bot prefix for your server<br>(i.e. `$prefix !`) |
 | $help | | Displays available commands and descriptions of them |
-
-Stay tuned for more features.
