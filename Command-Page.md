@@ -28,6 +28,8 @@ The bot will post an update every 5 minutes, since the coinmarketcap data is upd
 | $purge | | Toggles whether you want the bot to purge messages in the server or not (removes 100 msgs every iteration) |
 | $addc | **1.** Cryptocurrency to get live updates of | Adds a cryptocurrency to get live updates of<br>(i.e. `$addc bitcoin`)<br>(i.e. `$addc btc`) |
 | $remc | **1.** Cryptocurrency to remove from getting live updates of| Removes a cryptocurrency from getting live updates of<br>(i.e. `$remc bitcoin`)<br>(i.e. `$remc btc`) |
+| $getc | | Gets the list of currencies the channel is subbed to |
+| $interval | **1.** What interval you want the bot to post in. Current choices are:<br>**default** - post every 5 minutes<br> **half** - post at every half-hour mark<br> **hourly** - post at every hour mark<br> | Sets the interval of the bot updates.<br>(i.e. `$interval hourly`)
 
 ## AlertCommands:
 You can set alerts with this bot using the following commands. Once you add an alert with the `$adda` command, the bot will message the user directly once the condition has been met. For example, if you added an alert with `$adda bitcoin > 15000`, the user will get a message from the bot saying that the price of bitcoin is above 15000 USD if no fiat was specified.
