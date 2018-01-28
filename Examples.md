@@ -1,6 +1,6 @@
 # Subscriber Examples
 
-**Example of a live update the bot sends when you're subscribed (Time it sends is dependent on the interval set)**
+**Example of a live update the bot sends when you're subscribed (Currencies depend on what you subscribe to)**
 
 ![](https://github.com/kodycode/CoinMarketDiscordBot/blob/master/example_pics/live_update.png?raw=true)
 
