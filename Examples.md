@@ -14,7 +14,7 @@
 
 # Alert Examples
 
-**Example of an alert that the bot will send when your alert meets the condition you specified**
+**Example of an alert that the bot will DM when your alert meets the condition you specified**
 
 ![](https://github.com/kodycode/CoinMarketDiscordBot/blob/master/example_pics/alert.png?raw=true)
 
