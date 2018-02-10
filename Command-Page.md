@@ -30,6 +30,9 @@ You can set alerts with this bot using the following commands. Once you add an a
 | Commands      | Arguments | Output        |
 | ------------- | --------- | :------------:|
 | $adda | **1.** Cryptocurrency to set an alert of<br><br>**2.** Operator to compare the price specified and the market price. Choices are (`<`, `<=`, `>`, `>=`)<br><br>**3.** Price for condition to meet<br><br>**4.** (Optional) Fiat currency to convert to | Adds an alert notification for the user when a price meets the condition specified<br>(i.e. `$adda bitcoin <= 15000 aud`) |
+| $addah | **1.** Cryptocurrency to set an alert of<br><br>**2.** Operator to compare the price specified and the market price. Choices are (`<`, `<=`, `>`, `>=`)<br><br>**3.** Price for condition to meet<br> | Adds an alert notification for the user when the percent change in an hour (1h) meets the condition specified<br>(i.e. `$addah btc > 2`) |
+| $addad | **1.** Cryptocurrency to set an alert of<br><br>**2.** Operator to compare the price specified and the market price. Choices are (`<`, `<=`, `>`, `>=`)<br><br>**3.** Percent for condition to meet<br> | Adds an alert notification for the user when the percent change in a day (24h) meets the condition specified<br>(i.e. `$addad btc < 2`) |
+| $addaw | **1.** Cryptocurrency to set an alert of<br><br>**2.** Operator to compare the price specified and the market price. Choices are (`<`, `<=`, `>`, `>=`)<br><br>**3.** Price for condition to meet<br> | Adds an alert notification for the user when the percent change in a week (7d) meets the condition specified <br>(i.e. `$addaw bitcoin > 10`) |
 | $rema | **1.** Number of the specific alert to remove | Removes an alert notification made from the user. Use $geta to see what alert number's you can remove first.<br>(i.e. `$rema 5`) |
 | $geta | | Gets the list of alerts made from the user |
 
