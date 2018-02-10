@@ -25,7 +25,7 @@ The bot will post an update every 5 minutes, since the coinmarketcap data is upd
 | $subset | | Displays the subscriber settings of the channel.
 
 ## AlertCommands:
-You can set alerts with this bot using the following commands. Once you add an alert with the `$adda` command, the bot will message the user directly once the condition has been met. For example, if you added an alert with `$adda bitcoin > 15000`, the user will get a message from the bot saying that the price of bitcoin is above 15000 USD if no fiat was specified.
+You can set alerts with this bot using the following commands. Once you add an alert with the `$adda` command, the bot will send a notification to the channel that the condition has been met. If you want a DM from the bot, create an alert by DMing the bot first.
 
 | Commands      | Arguments | Output        |
 | ------------- | --------- | :------------:|
