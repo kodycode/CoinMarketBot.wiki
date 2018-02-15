@@ -49,9 +49,11 @@ You can set alerts with this bot using the following commands. Once you add an a
 ## MiscCommands:
 | Commands      | Arguments | Output        |
 | ------------- | --------- | :------------:|
-| $profile | | Shows the bot profile page |
-| $info | | Shows information about the bot |
 | $donate | | Shows donation information |
+| $info | | Shows information about the bot |
+| $profile | | Shows the bot profile page |
+| $updates | | Gives a link to the update log |
+
 
 ## BotCommands
 | Commands      | Arguments | Output        |
