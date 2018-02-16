@@ -1,3 +1,5 @@
+**[2/16/2018]** Just realized ETH prices are not working properly. Fix will be added later today.
+
 **[2/15/2018]** Price in ETH now shows with search results of cryptocurrencies. <s>Additionally, multi-coin searches have been fixed. If you aren't aware of this feature already, basically you can search multiple coins using a command such as: `$s btc,eth,ltc`</s><br>
 Additionally, I found something new to run the bot on and it seems to be working smoothly so far.
 EDIT: Multi-search still broken, will get to fixing it later.
