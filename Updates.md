@@ -2,6 +2,7 @@
 
 Also found out that the `$prefix` command wasn't working properly, but I've fixed it now. A reminder to all if you would ever like to change the bot prefix for your server, you can change it to your liking (See https://github.com/kodycode/CoinMarketBot/wiki/Command-Page#botcommands).
 
+EDIT: Apologize for the bot spam, just fixed it..
 ---
 **[2/16/2018]** Just realized ETH prices are not working properly. Fix added.
 
