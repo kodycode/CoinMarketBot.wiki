@@ -1,3 +1,6 @@
+**[2/18/2018]** You can now create alerts based on the price of a cryptocurrency in btc<br>(See https://github.com/kodycode/CoinMarketBot/wiki/Command-Page#alertcommands)
+
+---
 **[2/17/2018]** I've now added an even shorter way to look up crypto. Rather than `$search` or `$s`, you can just type the command prefix `$` with the cryptocurrencies you want to look up (See https://github.com/kodycode/CoinMarketBot/wiki/Command-Page#coinmarketcommands for documentation).
 
 Also found out that the `$prefix` command wasn't working properly, but I've fixed it now. A reminder to all if you would ever like to change the bot prefix for your server, you can change it to your liking (See https://github.com/kodycode/CoinMarketBot/wiki/Command-Page#botcommands).
