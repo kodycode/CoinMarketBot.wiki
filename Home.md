@@ -1,1 +1,1 @@
-Welcome to the CoinMarketDiscordBot wiki!
+Welcome to the CoinMarketBot wiki!
