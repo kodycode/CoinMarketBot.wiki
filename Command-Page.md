@@ -8,6 +8,18 @@ USD, AUD, BRL, CAD, CHF, CLP, CNY, CZK, DKK, EUR, GBP, HKD, HUF, IDR, ILS, INR, 
 
 **[See examples of some of the bot commands here](https://github.com/kodycode/CoinMarketDiscordBot/wiki/Examples)**
 
+## AdminCommands:
+If there are pesky users in your server toying with certain commands, you're now able to prevent users from abusing such commands. You can use admin commands so long as you have the **CMB ADMIN** role (case-sensitive) created and given to you, and from there you can use the following commands to enable/disable the following command categories for your server.
+
+| Commands      | Output        |
+| ------------- | :------------:|
+| $admin | Toggles admin-only mode in the server, so only admins are able to use commands.<br>(i.e. `$admin`) |
+| $togglea | Toggles alert command disability in the server. Only admins are able to use these commands. |
+| $togglec | Toggles cmc command disability in the server. Only admins are able to use these commands. |
+| $togglem | Toggles misc command disability in the server. Only admins are able to use these commands. |
+| $togglep | Toggles prefix command disability in the server. Only admins are able to use these commands. |
+| $toggles | Toggles subscriber command disability in the server. Only admins are able to use these commands. |
+
 ## SubscriberCommands:
 You can subscribe to the bot's subscriber list with ```$sub```, and from there you can add currencies to receive live posts from using ```$addc [enter cryptocurrency here]```. You can also toggle if you want the bot to purge messages or not (by default it will not purge the messages) by typing ```$purge```. With purge mode on, the bot will remove past messages beforehand then post the new update. To remove a currency you do not want to subscribe from, simply type ```$remc [cryptocurrency here]```. To unsub from the channel, just type ```$unsub```.
 
@@ -22,7 +34,7 @@ The bot will post an update every 5 minutes, since the coinmarketcap data is upd
 | $remc | **1.** Cryptocurrency to remove from getting live updates of| Removes a cryptocurrency from getting live updates of<br>(i.e. `$remc bitcoin`)<br>(i.e. `$remc btc`) |
 | $getc | | Gets the list of currencies the channel is subbed to |
 | $interval | **1.** What interval you want the bot to post in. Current choices are:<br>**default** - post every 5 minutes<br> **half** - post at every half-hour mark<br> **hourly** - post at every hour mark<br> | Sets the interval of the bot updates.<br>(i.e. `$interval hourly`) |
-| $subset | | Displays the subscriber settings of the channel.
+| $subset | | Displays the subscriber settings of the channel. |
 
 ## AlertCommands:
 You can set alerts with this bot using the following commands. Once you add an alert with the `$adda` command, the bot will send a notification to the channel that the condition has been met. If you want a DM from the bot, create an alert by DMing the bot first.
