@@ -13,7 +13,7 @@ If there are pesky users in your server toying with certain commands, you're now
 
 | Commands      | Output        |
 | ------------- | :------------:|
-| $admin | Toggles admin-only mode in the server, so only admins are able to use commands.<br>(i.e. `$admin`) |
+| $admin | Toggles admin-only mode in the server, so only admins are able to use commands. |
 | $togglea | Toggles alert command disability in the server. Only admins are able to use these commands. |
 | $togglec | Toggles cmc command disability in the server. Only admins are able to use these commands. |
 | $togglem | Toggles misc command disability in the server. Only admins are able to use these commands. |
