@@ -9,7 +9,7 @@ USD, AUD, BRL, CAD, CHF, CLP, CNY, CZK, DKK, EUR, GBP, HKD, HUF, IDR, ILS, INR, 
 **[See examples of some of the bot commands here](https://github.com/kodycode/CoinMarketDiscordBot/wiki/Examples)**
 
 ## AdminCommands:
-If there are pesky users in your server toying with certain commands, you're now able to prevent users from abusing such commands. You can use admin commands so long as you have the **CMB ADMIN** role (case-sensitive) created and given to you, and from there you can use the following commands to enable/disable the following command categories for your server.
+If there are pesky users in your server toying with certain commands, you're now able to prevent users from abusing such commands. You can use admin commands so long as you have the '**CMB ADMIN**' role (case-sensitive) created and given to you, and from there you can use the following commands to enable/disable the following command categories for your server.
 
 | Commands      | Output        |
 | ------------- | :------------:|
