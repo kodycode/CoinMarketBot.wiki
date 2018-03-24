@@ -1,3 +1,8 @@
+**[3/24/2018]** Server admins, you can now prevent commands from being abused in your server with the new Admin Commands. (See https://github.com/kodycode/CoinMarketBot/wiki/Command-Page#admincommands).<br><br>
+If you're also not aware, I've bumped the alert capacity to 20 for each user.<br><br>
+Should you come across any bugs or issues, feel free to reach out to me on Discord or on Github.
+
+---
 **[2/18/2018]** You can now create alerts based on the price of a cryptocurrency in btc<br>(See https://github.com/kodycode/CoinMarketBot/wiki/Command-Page#alertcommands)
 
 ---
