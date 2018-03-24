@@ -13,6 +13,7 @@ If there are pesky users in your server toying with certain commands, you're now
 
 | Commands      | Output        |
 | ------------- | :------------:|
+| $ss | Displays the server settings |
 | $admin | Toggles admin-only mode in the server, so only admins are able to use commands. |
 | $togglea | Toggles alert command disability in the server. Only admins are able to use these commands. |
 | $togglec | Toggles cmc command disability in the server. Only admins are able to use these commands. |
