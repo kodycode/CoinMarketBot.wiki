@@ -1,3 +1,14 @@
+**[4/8/2018]** Fixed an issue with alerts displaying exponentials. For example, rather than display in the alert list:
+
+`[1] Alert when Yoyow is less than 1.2e-05 BTC`
+
+Adding such an alert will now show as:
+
+`[1] Alert when Yoyow is less than 0.000012 BTC`
+
+This change only applies to new alerts from here on. Existing alerts will still show in exponential form, so you'd have to remake the alert to have alerts displayed properly.
+
+---
 **[3/26/2018]** Fixed an issue with commands not working in DMs.
 
 ---
