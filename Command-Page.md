@@ -17,9 +17,17 @@ If there are pesky users in your server toying with certain commands, you're now
 | $admin | Toggles admin-only mode in the server, so only admins are able to use commands. |
 | $togglea | Toggles alert command disability in the server. Only admins are able to use these commands. |
 | $togglec | Toggles coin-market command disability in the server. Only admins are able to use these commands. |
+| $togglecal | Toggles cal command disability in the server. Only admins are able to use these commands. |
 | $togglem | Toggles misc command disability in the server. Only admins are able to use these commands. |
 | $togglep | Toggles prefix command disability in the server. Only admins are able to use these commands. |
 | $toggles | Toggles subscriber command disability in the server. Only admins are able to use these commands. |
+
+## CalCommands:
+You can keep up to date with what events lie ahead for the cryptocurrency you're looking for.
+
+| Commands      | Arguments |Output        |
+| ------------- | --------- |:------------:|
+| $cal | **1.** Cryptocurrency to look up<br><br>**2.** (Optional) Number in the event list to get information on<br>(By default it will be the first/upcoming event) | Shows an upcoming event for the coin given<br>(i.e. `$cal btc`) |
 
 ## SubscriberCommands:
 You can subscribe to the bot's subscriber list with ```$sub```, and from there you can add currencies to receive live posts from using ```$addc [enter cryptocurrency here]```. You can also toggle if you want the bot to purge messages or not (by default it will not purge the messages) by typing ```$purge```. With purge mode on, the bot will remove past messages beforehand then post the new update. To remove a currency you do not want to subscribe from, simply type ```$remc [cryptocurrency here]```. To unsub from the channel, just type ```$unsub```.
