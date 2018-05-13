@@ -1,3 +1,9 @@
+# Calendar Example
+
+**Example of how events are displayed through the bot**
+
+![](https://puu.sh/AlfkD/ed43e92d6e.png)
+
 # Subscriber Examples
 
 **Example of a live update the bot sends when you're subscribed (Currencies depend on what you subscribe to)**
