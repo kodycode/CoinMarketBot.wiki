@@ -1,4 +1,4 @@
-**[5/13/2018]** I've added a new command called `$cal`. With this command, you're able to search up upcoming events, forks, conferences, etc. for a particular cryptocurrency based on events reported to https://coinmarketcal.com/. See [here](https://github.com/kodycode/CoinMarketBot/wiki/Command-Page#calcommands) or type to the bot `$cal` for more information.
+**[5/13/2018]** I've added a new command called `$cal`. With this command, you're able to search up upcoming events, forks, conferences, etc. for a particular cryptocurrency based on reports on https://coinmarketcal.com/. See [here](https://github.com/kodycode/CoinMarketBot/wiki/Command-Page#calcommands) or type to the bot `$cal` for more information.
 
 ---
 **[4/8/2018]** Fixed an issue with alerts displaying exponentials. For example, rather than display in the alert list:
