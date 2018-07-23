@@ -1,3 +1,8 @@
+**[7/22/2018]** Added more intervals (See [subscriber commands](https://github.com/kodycode/CoinMarketBot/wiki/Command-Page#subscribercommands))
+
+It's been a while since I put out an update and to be honest, I'm not as interested in maintaining the bot anymore as I was when I first started creating it. I'll still continue to host the bot for the time being and rework the bot to use a different API to accommodate for more features in demand, but as far as new updates and feature requests go, I'm not sure if it's something I'd like to spend my time on implementing anymore..
+
+---
 **[5/13/2018]** I've added a new command called `$cal`. With this command, you're able to search up upcoming events, forks, conferences, etc. for a particular cryptocurrency based on reports on https://coinmarketcal.com/. See [here](https://github.com/kodycode/CoinMarketBot/wiki/Command-Page#calcommands) or type to the bot `$cal` for more information.
 
 ---
