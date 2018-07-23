@@ -42,7 +42,7 @@ The bot will post an update every 5 minutes, since the coinmarketcap data is upd
 | $addc | **1.** Cryptocurrency to get live updates of | Adds a cryptocurrency to get live updates of<br>(i.e. `$addc bitcoin`)<br>(i.e. `$addc btc`) |
 | $remc | **1.** Cryptocurrency to remove from getting live updates of| Removes a cryptocurrency from getting live updates of<br>(i.e. `$remc bitcoin`)<br>(i.e. `$remc btc`) |
 | $getc | | Gets the list of currencies the channel is subbed to |
-| $interval | **1.** What interval you want the bot to post in. Current choices are:<br>**default** - post every 5 minutes<br> **half** - post at every half-hour mark<br> **hourly** - post at every hour mark<br> **2h** - posts every 2 hours<br> **3h** - posts every 3 hours<br> **6h** - posts every 6 hours<br> **12h** - posts every 12 hours<br> **24h** - posts every 24 hours<br> | Sets the interval of the bot updates (interval starts from midnight EST).<br>(i.e. `$interval hourly`) |
+| $interval | **1.** What interval you want the bot to post in. Current choices are:<br>**default** - post every 5 minutes<br> **half** - post at every half-hour mark<br> **hourly** - post at every hour mark<br> **2h** - posts every 2 hours<br> **3h** - posts every 3 hours<br> **6h** - posts every 6 hours<br> **12h** - posts every 12 hours<br> **24h** - posts every 24 hours<br> | Sets the interval of the bot updates (interval starts from midnight).<br>(i.e. `$interval hourly`) |
 | $subset | | Displays the subscriber settings of the channel. |
 
 ## AlertCommands:
