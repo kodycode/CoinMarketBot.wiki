@@ -1,6 +1,6 @@
 **[11/15/2018]** Quick-Fixed an issue with alert feature breaking down due to improper btc unit formatting in alerts.json. Will improve fix at a later date.
 
-Unfortunate to hear, the bot will be down by the end of November in order to update the bot to accommodate for the coinmarketcap API integration. If barnumbirr updates the API Wrapper to wrap around the professional API in time, the bot may be up by late December after my finals, or early/mid-january if it comes down to making my own. I'd like to thank every user whose used my bot so far, and I hope everyone will continue to enjoy it coming 2019. I'll try my best to get it back up ASAP, and implement those features I've put off for so long.
+~~Unfortunate to hear, the bot will be down ~~by the end of November~~ if the v1 API is no longer in use in order to update the bot to accommodate for the coinmarketcap API integration. If barnumbirr updates the API Wrapper to wrap around the professional API in time, the bot may be updated by late December after my finals, or early/mid-january if it comes down to making my own. I'd like to thank every user whose used my bot so far, and I hope everyone will continue to enjoy it coming 2019. I'll try my best to get it back up ASAP, and implement those features I've put off for so long.
 
 ---
 **[7/22/2018]** Added more intervals (See [subscriber commands](https://github.com/kodycode/CoinMarketBot/wiki/Command-Page#subscribercommands))
