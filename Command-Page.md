@@ -69,12 +69,13 @@ You can set alerts with this bot using the following commands. Once you add an a
 | $stats | **1.** (Optional) Fiat currency to convert to | Displays the overall stats of the coin market<br>(i.e. `$stats cad`) |
 
 ## MiscCommands:
-| Commands      | Arguments | Output        |
-| ------------- | --------- | :------------:|
-| $donate | | Shows donation information |
-| $info | | Shows information about the bot |
-| $profile | | Shows the bot profile page |
-| $updates | | Gives a link to the update log |
+| Commands      | Output        |
+| ------------- | :------------:|
+| $donate | Shows donation information |
+| $info | Shows information about the bot |
+| $profile | Shows the bot profile page |
+| $patreon | Shows the patreon page for the bot |
+| $updates | Gives a link to the update log |
 
 
 ## BotCommands
