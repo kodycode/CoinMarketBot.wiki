@@ -2,7 +2,7 @@
 
 For new features, I've embedded the cryptocurrency icons into search results of a single cryptocurrency, and I've also added a URL re-direct to the coinmarketcap page of the cryptocurrency from clicking on the line containing the link and name of the cryptocurrency. I've also added volume, max supply, and changed available supply to be circulating supply as well in the display of the search.
 
-While donations weren't emphasized before, they're needed in order to keep the bot running as well as for new development of features as well. Paypal donations are still accepted, but I've also created a patreon page for users that wish to support the bot in that way. See [here](https://www.patreon.com/coinmarketbot). I've also added a `patreon` command that displays the patreon link on Discord.
+While donations weren't emphasized before, they're needed in order to keep the bot running as well as for new development of features as well. Paypal donations are still accepted, but I've also created a patreon page for users that wish to support the bot in that way. [Click here to see the patreon page.](https://www.patreon.com/coinmarketbot) I've also added a `patreon` command that displays the patreon link on Discord.
 
 ---
 **[12/27/2018]** As of today, coinmarketcap has officially changed the v1 API. The bot will be down in order to make updates. Stay tuned.
