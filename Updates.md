@@ -1,3 +1,10 @@
+**[12/29/2018]** Bot going back up. Some commands may be unstable but will keep tabs on the error log should any errors come up. For now, commands `cb` and the `half` and `hourly` options from the `interval` command are removed due to restrictions that come with the new coinmarketcap API. The `default` option for the `interval` command is now 60 minutes. The bot also fetches new cryptocurrency data on an hourly basis as opposed to being 5 minutes, and BTC and ETH prices are currently down. 
+
+For new features, I've embedded the cryptocurrency icons into search results of a single cryptocurrency, and I've also added a URL re-direct to the coinmarketcap page of the cryptocurrency from clicking on the line containing the link and name of the cryptocurrency. I've also added volume, max supply, and changed available supply to be circulating supply as well in the display of the search.
+
+While donations weren't emphasized before, they're needed in order to keep the bot running as well as for new development of features as well. Paypal donations are still accepted, but I've also created a patreon page for users that wish to support the bot in that way. See [here](https://www.patreon.com/coinmarketbot). I've also added a `patreon` command that displays the patreon link on Discord.
+
+---
 **[12/27/2018]** As of today, coinmarketcap has officially changed the v1 API. The bot will be down in order to make updates. Stay tuned.
 
 ---
