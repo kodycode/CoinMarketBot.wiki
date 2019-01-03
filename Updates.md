@@ -1,3 +1,6 @@
+**[1/2/2019]** Minor error fixes. Fixed topfive command stacking on top of previous topfive data.
+
+---
 **[12/31/2018]** Added `topfive` command and fixed and error with the bot not adding alerts.
 
 ---
